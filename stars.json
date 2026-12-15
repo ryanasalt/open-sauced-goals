@@ -7,9 +7,9 @@
   },
   {
     "full_name": "standardnotes/app",
-    "stargazers_count": 6756,
-    "open_issues_count": 100,
-    "forks_count": 579
+    "stargazers_count": 6764,
+    "open_issues_count": 101,
+    "forks_count": 578
   },
   {
     "full_name": "sjgant80-hub/exitengine",
@@ -18,10 +18,10 @@
     "forks_count": 6
   },
   {
-    "full_name": "Egonex-AI/Understand-Anything",
-    "stargazers_count": 96185,
-    "open_issues_count": 388,
-    "forks_count": 8177
+    "full_name": "KnowifyLab/Understand-Anything",
+    "stargazers_count": 96542,
+    "open_issues_count": 390,
+    "forks_count": 8205
   },
   {
     "full_name": "kcwoodfield/LifeOS-OSS",
@@ -43,9 +43,9 @@
   },
   {
     "full_name": "huggingface/agents-course",
-    "stargazers_count": 36240,
-    "open_issues_count": 210,
-    "forks_count": 2613
+    "stargazers_count": 36544,
+    "open_issues_count": 215,
+    "forks_count": 2637
   },
   {
     "full_name": "OpenBB-finance/awesome-openbb",
@@ -61,33 +61,33 @@
   },
   {
     "full_name": "jpmorganchase/python-training",
-    "stargazers_count": 14571,
+    "stargazers_count": 14594,
     "open_issues_count": 7,
-    "forks_count": 2325
+    "forks_count": 2324
   },
   {
     "full_name": "maybe-finance/maybe",
-    "stargazers_count": 54162,
+    "stargazers_count": 54156,
     "open_issues_count": 0,
-    "forks_count": 5662
+    "forks_count": 5653
   },
   {
     "full_name": "remoteintech/remote-jobs",
-    "stargazers_count": 41398,
-    "open_issues_count": 16,
+    "stargazers_count": 41407,
+    "open_issues_count": 17,
     "forks_count": 3989
   },
   {
     "full_name": "danbuchal/portfolio-tracker",
-    "stargazers_count": 157,
+    "stargazers_count": 158,
     "open_issues_count": 15,
     "forks_count": 7
   },
   {
     "full_name": "codecrafters-io/build-your-own-x",
-    "stargazers_count": 568689,
-    "open_issues_count": 660,
-    "forks_count": 53092
+    "stargazers_count": 569353,
+    "open_issues_count": 663,
+    "forks_count": 53118
   },
   {
     "full_name": "lyz-code/blue-book",
@@ -109,9 +109,9 @@
   },
   {
     "full_name": "redcanaryco/atomic-red-team",
-    "stargazers_count": 12991,
-    "open_issues_count": 51,
-    "forks_count": 3290
+    "stargazers_count": 13008,
+    "open_issues_count": 52,
+    "forks_count": 3294
   },
   {
     "full_name": "GrayHatHacking/GHHv6",
@@ -121,21 +121,21 @@
   },
   {
     "full_name": "devcontainers/spec",
-    "stargazers_count": 5877,
+    "stargazers_count": 5880,
     "open_issues_count": 191,
-    "forks_count": 515
+    "forks_count": 516
   },
   {
     "full_name": "SimpleHomelab/Docker-Traefik",
-    "stargazers_count": 3449,
+    "stargazers_count": 3450,
     "open_issues_count": 1,
     "forks_count": 627
   },
   {
     "full_name": "openbq-org/OpenBB",
-    "stargazers_count": 76272,
-    "open_issues_count": 123,
-    "forks_count": 7991
+    "stargazers_count": 76382,
+    "open_issues_count": 127,
+    "forks_count": 8004
   },
   {
     "full_name": "AI-Maker-Space/LLM-Ops-Cohort-1",
@@ -145,15 +145,15 @@
   },
   {
     "full_name": "MonitorControl/MonitorControl",
-    "stargazers_count": 34985,
-    "open_issues_count": 42,
+    "stargazers_count": 35033,
+    "open_issues_count": 43,
     "forks_count": 1058
   },
   {
     "full_name": "Avaiga/taipy",
-    "stargazers_count": 19457,
+    "stargazers_count": 19461,
     "open_issues_count": 234,
-    "forks_count": 1997
+    "forks_count": 1996
   },
   {
     "full_name": "Azure/Build-Modern-AI-Apps",
@@ -175,8 +175,8 @@
   },
   {
     "full_name": "finos/common-domain-model",
-    "stargazers_count": 306,
-    "open_issues_count": 105,
+    "stargazers_count": 309,
+    "open_issues_count": 119,
     "forks_count": 148
   }
 ]
